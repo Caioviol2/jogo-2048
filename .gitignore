@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dados gerados ao jogar
+saves/*.save
+historico.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
